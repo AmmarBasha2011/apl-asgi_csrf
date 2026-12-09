@@ -1,20 +1,20 @@
 {
-  "name": "asgi_csrf",
-  "package": "asgi-csrf",
-  "version": "1.0.0",
-  "title": "مكتبة asgi_csrf — مكتبة asgi_csrf للغة APL للغة APL",
-  "description": "مكتبة asgi_csrf للغة APL. كلمات عربية للغة APL تلف حزمة asgi_csrf.",
-  "entry": "asgi_csrf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "asgi-csrf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "asgi_csrf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-asgi_csrf"
+ "name": "asgi_csrf",
+ "package": "asgi-csrf",
+ "version": "1.0.0",
+ "title": "مكتبة asgi_csrf للغة APL",
+ "description": "مكتبة asgi_csrf للغة APL. كلمات عربية للغة APL تلف حزمة asgi_csrf.",
+ "entry": "asgi_csrf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "asgi-csrf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "asgi_csrf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-asgi_csrf"
 }
